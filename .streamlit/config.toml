@@ -1,0 +1,14 @@
+[server]
+address = "localhost"        # local only; change deliberately if you host it
+maxUploadSize = 100          # MB, matches Prisma AIRS limit
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#FA582D"
+backgroundColor = "#0A0F1C"
+secondaryBackgroundColor = "#111A2E"
+textColor = "#E9EEF7"
