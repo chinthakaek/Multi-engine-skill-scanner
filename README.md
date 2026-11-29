@@ -5,6 +5,8 @@ A local Streamlit app that scans agent skills (SKILL.md plus scripts) with sever
 differently (rules, dataflow, LLM review, sandbox detonation), so the app runs whichever engines you have available and
 shows all their verdicts and findings in one view.
 
+![SkillSec results view: verdicts and findings from three engines for the bundled test samples](docs/screenshot.png)
+
 ## Setup (once)
 ```bash
 cd SkillSec
@@ -36,7 +38,7 @@ AIRS_SCSG_UUID=<supply chain security group uuid>
 4. **Prisma AIRS dynamic analysis** can take up to ~45 min on first scan. Use **🔄 Refresh AIRS results** later, or
    turn on *Wait for dynamic results* in Options.
 5. **Past runs** are saved in `runs/<run-id>/`: `results.json` holds verdicts, findings and labels, `skills/` holds the skill copies and `raw/` holds the scanner output.
-   Reload them from the sidebar.
+   Reload them from the sidebar, or open one directly with `http://localhost:8501/?run=<run-id>`.
 6. **Deleting:**
    - In the sidebar, **🗑 Manage stored runs** deletes one run's files (keeping its results), a whole run, or every run.
    - The results view has **Delete skill files** and **Delete this run** buttons.

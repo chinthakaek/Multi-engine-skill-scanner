@@ -233,6 +233,9 @@ if go:
 
 
 # ---------------------------------------------------------------- results
+_qrun = st.query_params.get("run")
+if _qrun and _qrun in {r.name for r in runner.list_runs()} and "run_id" not in st.session_state:
+    st.session_state["run_id"] = _qrun
 rid = st.session_state.get("run_id")
 if not rid or not (config.RUNS_DIR / rid / "results.json").exists():
     st.info("Choose skills above and press **Run scan**. Results from past runs can be loaded from the sidebar.")
